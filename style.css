@@ -1,0 +1,41 @@
+.gallery{
+ display:grid;
+ grid-template-columns:repeat(4,3fr);
+  grid-gap:10px;
+  max-width: 1000px;
+  margin: 2 auto;
+  overflow:hidden;
+}
+.gallery img{
+  width:90%;
+  height: 150px;
+  padding:10px;
+  border: 1px solid black;
+}
+  .gallery img:hover {
+    z-index: 9;
+    transform: scale (1.3);
+    transition: transform ease 0.5;
+  }
+.gallery {
+  display: grid;
+  grid-template-columns: repeat (3, 1fr);
+  grid-gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+.gallery img{
+  width: 100;
+  height: 150px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  background: #fff;
+  object-fit: contain;
+  position: relative;
+}
+.gallery img:hover {
+  z-index: 9;
+  transform: scale(1.3);
+  transition: transform ease 0.5s;
+}
